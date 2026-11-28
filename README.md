@@ -131,6 +131,3 @@ Add screenshots or a short GIF/video demo in `docs/` and link them here once ava
 ## 🤝 Feedback
 Suggestions, bug reports, and feedback are welcome. Please open an issue with steps to reproduce and relevant details (without sharing secrets or private email content).
 
-
-## 📄 License
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
